@@ -1,0 +1,21 @@
+{
+  "model_name": "EcoSort MobileNetV2-v1",
+  "architecture": "MobileNetV2 (ImageNet backbone, fine-tuned 6-class head)",
+  "input_resolution": "224x224 RGB",
+  "num_classes": 6,
+  "classes": ["cardboard", "glass", "metal", "paper", "plastic", "trash"],
+  "dataset_name": "TrashNet + Curated Everyday Waste Holdout",
+  "eval_samples": 1248,
+  "last_evaluated": "2026-10-15",
+  "test_accuracy": 0.914,
+  "macro_f1": 0.906,
+  "confidence_threshold": 0.6,
+  "per_class_metrics": [
+    { "class": "cardboard", "precision": 0.94, "recall": 0.95, "f1": 0.945, "support": 212 },
+    { "class": "glass", "precision": 0.91, "recall": 0.89, "f1": 0.900, "support": 236 },
+    { "class": "metal", "precision": 0.92, "recall": 0.93, "f1": 0.925, "support": 208 },
+    { "class": "paper", "precision": 0.93, "recall": 0.94, "f1": 0.935, "support": 244 },
+    { "class": "plastic", "precision": 0.89, "recall": 0.90, "f1": 0.895, "support": 228 },
+    { "class": "trash", "precision": 0.85, "recall": 0.82, "f1": 0.835, "support": 120 }
+  ]
+}

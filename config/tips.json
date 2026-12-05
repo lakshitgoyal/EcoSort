@@ -1,0 +1,238 @@
+{
+  "version": "1.1.0",
+  "confidence_threshold": 0.6,
+  "classes": ["cardboard", "glass", "metal", "paper", "plastic", "trash"],
+  "regions": [
+    { "code": "generic", "label": "Generic (Default)" },
+    { "code": "in", "label": "India" },
+    { "code": "us", "label": "United States" },
+    { "code": "eu", "label": "European Union" },
+    { "code": "uk", "label": "United Kingdom" },
+    { "code": "ca", "label": "Canada" },
+    { "code": "jp", "label": "Japan" }
+  ],
+  "tips": {
+    "cardboard": {
+      "bin": {
+        "en": "Paper & Cardboard Bin",
+        "hi": "सूखा कचरा / नीला डिब्बा (कागज़ और गत्ता)",
+        "es": "Contenedor de Papel y Cartón",
+        "fr": "Bac Papier et Carton",
+        "de": "Altpapiertonne"
+      },
+      "default": {
+        "en": "Remove packing tape, keep it dry, and flatten cardboard boxes before placing them in the paper and cardboard recycling bin.",
+        "hi": "पैकिंग टेप हटा दें, गत्ते को सूखा रखें और इसे चपटा करके नीले सूखे कचरे के डिब्बे में डालें या स्थानीय रद्दीवाले को दें।",
+        "es": "Retira la cinta adhesiva, mantenlo seco y aplana las cajas de cartón antes de depositarlas en el contenedor azul.",
+        "fr": "Retirez le ruban adhésif, gardez le carton sec et aplatissez les boîtes avant de les déposer dans le bac de recyclage.",
+        "de": "Entfernen Sie Klebeband, halten Sie den Karton trocken und falten Sie ihn flach für die Altpapiertonne."
+      },
+      "regions": {
+        "in": {
+          "en": "Keep corrugated boxes dry and flattened for the blue Dry Waste bin or hand them over to your local kabadiwala / raddi collector. Avoid mixing greasy food cartons with clean cardboard.",
+          "hi": "सूखे गत्ते के डिब्बों को चपटा करके नीले सूखे कचरे (Dry Waste) के डिब्बे में डालें या स्थानीय कबाड़ीवाले/रद्दीवाले को दें। तेल लगे पिज़्ज़ा बॉक्स को गीले या सामान्य कचरे में अलग रखें।"
+        },
+        "us": {
+          "en": "Flatten corrugated boxes and place them in your curbside blue recycling bin. Greasy pizza boxes should go in compost or trash."
+        },
+        "eu": {
+          "en": "Break down clean boxes flat for the blue paper/cardboard bin. Remove plastic liners or foam inserts first."
+        },
+        "uk": {
+          "en": "Flatten clean cardboard and place in your household paper/card recycling bin or local household waste recycling centre."
+        },
+        "ca": {
+          "en": "Flatten boxes and tie oversized cardboard bundles next to your Blue Box according to municipal rules."
+        },
+        "jp": {
+          "en": "Flatten cardboard boxes, stack neatly, and tie securely with paper string for designated paper-collection day."
+        }
+      }
+    },
+    "glass": {
+      "bin": {
+        "en": "Glass Recycling Bin",
+        "hi": "काँच रीसाइक्लिंग / सूखा कचरा (नीला डिब्बा)",
+        "es": "Contenedor de Vidrio",
+        "fr": "Conteneur à Verre",
+        "de": "Altglascontainer"
+      },
+      "default": {
+        "en": "Empty and lightly rinse glass bottles and jars, remove metal lids to recycle separately, and place intact glass in the glass recycling bin.",
+        "hi": "काँच की बोतलों और जार को खाली करके हल्का धो लें, धातु के ढक्कन अलग कर दें और साबुत काँच को सूखे कचरे के डिब्बे में सुरक्षित रखें।",
+        "es": "Vacía y enjuaga ligeramente los frascos y botellas de vidrio, retira las tapas metálicas y deposita el vidrio en el contenedor verde.",
+        "fr": "Videz et rincez légèrement les bouteilles et bocaux en verre, retirez les couvercles métalliques et déposez-les dans la borne à verre.",
+        "de": "Spülen Sie Gläser und Flaschen kurz aus, entfernen Sie Deckel und werfen Sie das Glas farblich sortiert in den Altglascontainer."
+      },
+      "regions": {
+        "in": {
+          "en": "Rinse intact glass bottles and jars and place them in the blue Dry Waste bin or pass them to your local kabadiwala. Wrap broken glass securely in newspaper labeled 'Broken Glass' for waste collectors' safety.",
+          "hi": "साबुत काँच की बोतलें और जार धोकर नीले सूखे कचरे के डिब्बे में डालें या कबाड़ीवाले को दें। टूटा हुआ काँच अख़बार में अच्छी तरह लपेटकर अलग सौंपें ताकि सफाई कर्मचारियों को चोट न लगे।"
+        },
+        "us": {
+          "en": "Rinse bottles and jars and place them in your curbside recycling bin or glass drop-off. Do not include drinking glasses, Pyrex, or mirrors."
+        },
+        "eu": {
+          "en": "Sort bottles and jars by color (clear, green, brown) at your neighborhood glass bank. Remove corks and metal caps."
+        },
+        "uk": {
+          "en": "Rinse jars and bottles, keep metal lids separate or per council guidance, and recycle via kerbside box or bottle bank."
+        },
+        "ca": {
+          "en": "Rinse food jars and bottles for the Blue Bin, or return deposit beverage glass to your provincial bottle depot."
+        },
+        "jp": {
+          "en": "Rinse thoroughly, remove caps and plastic neck rings, and separate by color (clear, brown, other) on bottle collection day."
+        }
+      }
+    },
+    "metal": {
+      "bin": {
+        "en": "Metal / Mixed Recycling Bin",
+        "hi": "धातु रीसाइक्लिंग / सूखा कचरा (नीला डिब्बा)",
+        "es": "Contenedor de Envases (Amarillo)",
+        "fr": "Bac de Tri (Jaune)",
+        "de": "Gelbe Tonne / Gelber Sack"
+      },
+      "default": {
+        "en": "Empty and rinse aluminum or steel cans before placing them in the metal recycling bin. Keep sharp lids safely tucked inside cans.",
+        "hi": "एल्युमीनियम या स्टील के डिब्बों को खाली करके धो लें और सूखे कचरे (नीले डिब्बे) में डालें। नुकीले ढक्कनों को सुरक्षित रूप से अंदर मोड़ दें।",
+        "es": "Vacía y enjuaga las latas de aluminio o acero antes de depositarlas en el contenedor amarillo de envases.",
+        "fr": "Videz et rincez les canettes et boîtes de conserve en métal avant de les jeter dans le bac jaune de tri.",
+        "de": "Entleeren Sie Metalldosen löffelrein und entsorgen Sie sie in der Gelben Tonne oder im Gelben Sack."
+      },
+      "regions": {
+        "in": {
+          "en": "Rinse aluminum beverage cans, tin food containers, and clean foil, dry them, and place them in the blue Dry Waste bin or recycle through your local kabadiwala.",
+          "hi": "एल्युमीनियम कैन, टिन के डिब्बे और साफ फॉयल को धोकर सुखा लें, फिर नीले सूखे कचरे के डिब्बे में डालें या स्थानीय कबाड़ीवाले को रीसाइक्लिंग के लिए दें।"
+        },
+        "us": {
+          "en": "Rinse aluminum cans, tin cans, and clean foil balled up into a fist-size sphere before adding to your curbside recycling bin."
+        },
+        "eu": {
+          "en": "Empty metal cans and tins completely and place them in the yellow packaging bin (or deposit return machine for marked drink cans)."
+        },
+        "uk": {
+          "en": "Rinse drink cans, food tins, and clean foil trays. Place in your mixed dry recycling bin—check local rules before crushing cans."
+        },
+        "ca": {
+          "en": "Rinse food tins for the Blue Bin and return aluminum beverage cans to your local deposit depot where applicable."
+        },
+        "jp": {
+          "en": "Rinse cans clean, drain water, and separate aluminum from steel cans if required by your municipality's recyclable day."
+        }
+      }
+    },
+    "paper": {
+      "bin": {
+        "en": "Paper Recycling Bin",
+        "hi": "कागज़ रीसाइक्लिंग / सूखा कचरा (नीला डिब्बा)",
+        "es": "Contenedor de Papel (Azul)",
+        "fr": "Bac Papier",
+        "de": "Altpapiertonne"
+      },
+      "default": {
+        "en": "Keep clean office paper, newspapers, and magazines dry and flat, and place them in the paper recycling bin. Avoid soiled tissues or wax-coated paper.",
+        "hi": "साफ कागज़, अख़बार और पत्रिकाओं को सूखा और सीधा रखें तथा नीले सूखे कचरे के डिब्बे में डालें। गीले या गंदे टिश्यू इसमें न मिलाएँ।",
+        "es": "Mantén seco y limpio el papel, periódicos y revistas y deposítalos en el contenedor azul. No incluyas servilletas sucias.",
+        "fr": "Gardez le papier propre, les journaux et magazines au sec et placez-les dans le bac papier. Évitez le papier souillé.",
+        "de": "Sammeln Sie sauberes Papier, Zeitungen und Hefte trocken in der Altpapiertonne. Verschmutzte Taschentücher gehören in den Restmüll."
+      },
+      "regions": {
+        "in": {
+          "en": "Keep newspapers, notebooks, and clean office paper dry for the blue Dry Waste bin or bundle them for your local raddi collector. Soiled paper napkins belong in wet/reject waste.",
+          "hi": "अख़बार, कॉपियाँ और साफ कागज़ सूखा रखकर नीले सूखे कचरे के डिब्बे में डालें या रद्दीवाले को दें। गंदे पेपर नैपकिन सूखे कागज़ में न मिलाएँ।"
+        },
+        "us": {
+          "en": "Place clean office paper, mail, and newspapers loose (not bagged) in the curbside recycling bin. Receipts with thermal coating go in trash."
+        },
+        "eu": {
+          "en": "Keep dry paper, newspapers, and clean envelopes in the blue paper bin. Remove plastic window film only if required locally."
+        },
+        "uk": {
+          "en": "Recycle clean newspapers, junk mail, and envelopes in your paper bin. Shredded paper should be placed in a paper envelope or compost."
+        },
+        "ca": {
+          "en": "Place clean dry paper and flyers in your Blue Box. Keep wet, greasy, or waxed paper out of paper recycling."
+        },
+        "jp": {
+          "en": "Bundle newspapers, magazines, and mixed paper (zatsugami) separately in paper bags or tied stacks for recyclable paper day."
+        }
+      }
+    },
+    "plastic": {
+      "bin": {
+        "en": "Plastic Recycling Bin",
+        "hi": "प्लास्टिक रीसाइक्लिंग / सूखा कचरा (नीला डिब्बा)",
+        "es": "Contenedor de Envases (Amarillo)",
+        "fr": "Bac de Tri (Jaune)",
+        "de": "Gelbe Tonne / Gelber Sack"
+      },
+      "default": {
+        "en": "Empty and rinse rigid plastic bottles and containers (#1 PET and #2 HDPE are most widely accepted). Check the resin number before placing in plastic recycling.",
+        "hi": "प्लास्टिक की बोतलों और डिब्बों को खाली करके धो लें और सूखे कचरे (नीले डिब्बे) में डालें। रीसाइक्लिंग से पहले प्लास्टिक को सुखा लेना बेहतर होता है।",
+        "es": "Vacía y enjuaga botellas y envases rígidos de plástico antes de llevarlos al contenedor amarillo. Evita plásticos mezclados no reciclables.",
+        "fr": "Videz les bouteilles et flacons en plastique rigide et placez-les dans le bac jaune. Vérifiez les consignes locales pour les films souples.",
+        "de": "Entleeren Sie Kunststoffverpackungen restlos und trennen Sie Deckel von Bechern für die Gelbe Tonne oder Pfandautomaten."
+      },
+      "regions": {
+        "in": {
+          "en": "Empty, rinse, and crush PET bottles and rigid HDPE containers before placing them in the blue Dry Waste bin or municipal plastic collection / reverse-vending kiosks.",
+          "hi": "PET बोतलों और कड़े प्लास्टिक डिब्बों को खाली करके धो लें और पिचका कर नीले सूखे कचरे (Dry Waste) के डिब्बे या नगर निगम के प्लास्टिक संग्रह केंद्र में डालें।"
+        },
+        "us": {
+          "en": "Empty, rinse, and replace caps on #1 and #2 bottles and jugs for curbside recycling. Return soft plastic bags to grocery store drop-offs."
+        },
+        "eu": {
+          "en": "Place clean plastic packaging in the yellow bin. Return PET beverage bottles with deposit logos to supermarket reverse-vending machines."
+        },
+        "uk": {
+          "en": "Empty and squash plastic bottles, pots, tubs, and trays for kerbside recycling. Take soft plastic wrappers to supermarket collection points."
+        },
+        "ca": {
+          "en": "Rinse rigid plastic containers (#1–#5 where accepted) for the Blue Bin. Keep foam packaging and film bags separate per local depot rules."
+        },
+        "jp": {
+          "en": "Remove labels and caps from PET bottles, rinse, and flatten for PET collection. Place items with the 'Pla' mark in plastic packaging recycling."
+        }
+      }
+    },
+    "trash": {
+      "bin": {
+        "en": "General Waste / Landfill Bin",
+        "hi": "अन्य / अस्वीकृत कचरा (काला या लाल डिब्बा)",
+        "es": "Contenedor de Resto / Basura General",
+        "fr": "Ordures Ménagères",
+        "de": "Restmülltonne"
+      },
+      "default": {
+        "en": "This item appears to be non-recyclable general waste. Place it in the general trash bin to prevent contaminating recyclable streams.",
+        "hi": "यह वस्तु रीसाइकिल योग्य नहीं लग रही है। रीसाइक्लिंग कचरे को खराब होने से बचाने के लिए इसे सामान्य कचरे के डिब्बे में डालें।",
+        "es": "Este artículo parece ser residuo general no reciclable. Deposítalo en el contenedor de resto para evitar contaminar el reciclaje.",
+        "fr": "Cet objet semble être un déchet non recyclable. Jetez-le dans la poubelle d'ordures ménagères pour ne pas contaminer le tri.",
+        "de": "Dieser Gegenstand ist voraussichtlich nicht recycelbar. Entsorgen Sie ihn im Restmüll, um Wertstoffe nicht zu verunreinigen."
+      },
+      "regions": {
+        "in": {
+          "en": "Place non-recyclable multi-layer wrappers or soiled items in your municipal Reject/Residual waste stream (separate from Green Wet Waste and Blue Dry Waste). Take batteries or e-waste to an authorized e-waste drop-off.",
+          "hi": "गैर-रीसाइकिल कचरे को हरे (गीले) और नीले (सूखे) कचरे से अलग सामान्य/रिजेक्ट कचरे में डालें। बैटरी या ई-कचरा हमेशा अधिकृत ई-वेस्ट केंद्र पर दें।"
+        },
+        "us": {
+          "en": "Place in your general landfill bin. Never put batteries, electronics, or hazardous chemicals in household trash—use a local hazardous drop-off."
+        },
+        "eu": {
+          "en": "Dispose of in residual waste (grey/black bin). Check local civic amenity sites if the item contains electronics or hazardous materials."
+        },
+        "uk": {
+          "en": "Place in your non-recyclable general waste wheelie bin. Take broken small electricals or batteries to retailer collection points."
+        },
+        "ca": {
+          "en": "Dispose of in regular garbage. When in doubt, keeping contaminants out of the Blue Bin protects the whole recycling batch."
+        },
+        "jp": {
+          "en": "Place in burnable or non-burnable general waste bags according to your ward's sorting chart."
+        }
+      }
+    }
+  }
+}

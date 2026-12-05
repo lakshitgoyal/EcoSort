@@ -1,0 +1,6 @@
+{
+  "name": "EcoSort",
+  "description": "Identify waste materials from a photo and get clear, region-aware recycling disposal tips.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

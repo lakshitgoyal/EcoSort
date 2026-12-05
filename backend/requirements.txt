@@ -1,0 +1,10 @@
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+python-multipart>=0.0.12,<1.0.0
+pillow>=11.0.0,<12.0.0
+pillow-heif>=0.20.0,<1.0.0
+numpy>=1.26.4,<3.0.0
+# Uncomment when deploying with a trained MobileNetV2 .keras model:
+# tensorflow-cpu>=2.17.0,<2.19.0
+pytest>=8.3.0,<9.0.0
+httpx>=0.27.0,<1.0.0
